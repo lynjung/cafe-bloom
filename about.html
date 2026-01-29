@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About • Café Bloom</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="menu.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="logo" href="index.html">Café Bloom 🌷</a>
+
+      <button
+        class="menu-toggle"
+        aria-expanded="false"
+        aria-controls="site-menu"
+      >
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+        <span class="menu-toggle__bar"></span>
+      </button>
+
+      <nav id="site-menu" class="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main" class="page-wrap">
+      <h1 class="page-title">Our Story</h1>
+
+      <div class="grid-two">
+        <section class="card">
+          <h2>⏱️ Hours</h2>
+          <p>Mon–Fri: 7am–7pm<br />Sat–Sun: 8am–8pm</p>
+        </section>
+        <section class="card">
+          <h2>📍 Location</h2>
+          <p>123 Blossom Ave, Kennesaw, GA</p>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
